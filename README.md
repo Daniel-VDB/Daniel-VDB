@@ -1,4 +1,4 @@
-## Hi there 👋
+## BsC electrical engineering student at Technische Universiteit Eindhoven
 
 <!--
 **Daniel-VDB/Daniel-VDB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
